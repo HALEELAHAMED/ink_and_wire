@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "85957870394",
+    "firebase_url": "https://flutter-grocery-328c4-default-rtdb.firebaseio.com",
+    "project_id": "flutter-grocery-328c4",
+    "storage_bucket": "flutter-grocery-328c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85957870394:android:f796c3c7eb64cb5ac58603",
+        "android_client_info": {
+          "package_name": "com.example.ink_and_wire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1lOO4x_Gwfv7Tl12t4iTkIi4bdERDQsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85957870394:android:2bfe612a4f0a707ac58603",
+        "android_client_info": {
+          "package_name": "com.example.mobile_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1lOO4x_Gwfv7Tl12t4iTkIi4bdERDQsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85957870394:android:a3828c9018d37a99c58603",
+        "android_client_info": {
+          "package_name": "com.example.phone_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1lOO4x_Gwfv7Tl12t4iTkIi4bdERDQsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
